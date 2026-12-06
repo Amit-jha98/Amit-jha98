@@ -84,7 +84,7 @@ My experience spans full-stack development, API design, database engineering, cl
 
 **B.Tech, Computer Science and Engineering**  
 Government Engineering College, Madhubani · Bihar Engineering University  
-2023–2027 · **CGPA: 7.81/10.0**
+2023–2027 · **CGPA: 7.87/10.0**
 
 ## Get in Touch
 
